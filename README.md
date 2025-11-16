@@ -44,8 +44,6 @@ The notebook performs several data engineering steps:
 4. **Export**  
    Outputs a clean dataset ready to be imported into Tableau for visualization and storytelling.
 
----thing
-
 ## Significance
 
 This repository represents the **technical foundation** of the DAD competition process — bridging the gap between raw data and visual storytelling.  
